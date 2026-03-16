@@ -1,0 +1,1185 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    /* Master Design Palette */
+    --color-bg-body: #f4f7f6;
+    /* Soft premium grey-blue bg for contrast */
+    --color-bg-slide: #ffffff;
+    /* Crisp white for the actual pages */
+
+    /* Blue to Orange Gradient Colors */
+    --color-blue: #0066ff;
+    --color-orange: #ff6600;
+
+    /* Typography Colors */
+    --color-text-main: #14142b;
+    --color-text-body: #4e4b66;
+    --color-text-sub: #0066ff;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, var(--color-blue) 0%, var(--color-orange) 100%);
+    --gradient-glass: linear-gradient(135deg, rgba(255, 255, 255, 0.4) 0%, rgba(255, 255, 255, 0.1) 100%);
+
+    /* UI Measurements - A4 Portrait Ratio */
+    --page-width: 210mm;
+    --page-height: 297mm;
+    --page-padding: 30mm 25mm;
+
+    /* Shadows - Glassmorphism friendly */
+    --shadow-soft: 0 8px 24px 0 rgba(0, 102, 255, 0.08);
+    /* Blue shadow */
+    --shadow-inner: inset 0 0 0 1px rgba(255, 255, 255, 0.3);
+
+    /* Radii */
+    --radius-md: 16px;
+    --radius-lg: 20px;
+    --radius-circle: 50%;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Inter', Helvetica, Arial, sans-serif;
+    /* Premium modern sans-serif */
+    background-color: var(--color-bg-body);
+    color: var(--color-text-body);
+    line-height: 1.6;
+    font-size: 16px;
+    /* Explicitly set base sizing */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+    /* Increased separation between sections */
+    padding: 3rem 0;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Typography Hierarchy */
+h1,
+h2,
+h3,
+h4,
+strong {
+    font-family: 'Inter', sans-serif;
+    /* Premium headers */
+    color: var(--color-text-main);
+    font-weight: 700;
+    /* Bold headers */
+    letter-spacing: -0.02em;
+    /* Modern tight headers */
+}
+
+.text-accent {
+    color: var(--color-blue);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-white {
+    color: #ffffff !important;
+}
+
+.opacity-80 {
+    opacity: 0.8;
+}
+
+/* Structural Classes */
+.mt-4 {
+    margin-top: 1.5rem;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem;
+}
+
+.mt-auto {
+    margin-top: auto;
+}
+
+/* Glassmorphism Classes */
+.glass-panel {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+}
+
+.shadow-box {
+    background: var(--color-bg-slide);
+    box-shadow: var(--shadow-soft);
+    border: 1px solid rgba(0, 102, 255, 0.05);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.shadow-box.highlight {
+    background: var(--gradient-primary);
+    border: none;
+    color: white;
+}
+
+.shadow-box:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px 0 rgba(255, 102, 0, 0.12);
+}
+
+.rounded-circle {
+    border-radius: var(--radius-circle);
+    overflow: hidden;
+}
+
+/* Background Decor */
+.global-gradient-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(135deg, rgba(0, 102, 255, 0.08) 0%, rgba(255, 102, 0, 0.08) 100%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* Page Container (A4 Portrait) */
+.slide-page {
+    width: var(--page-width);
+    height: var(--page-height);
+    background: linear-gradient(135deg, rgba(0, 102, 255, 0.02) 0%, rgba(255, 102, 0, 0.02) 100%);
+    padding: var(--page-padding);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+}
+
+/* Universal Slide Gradients for unmatched visibility & consistency */
+.slide-page::before {
+    content: "";
+    position: absolute;
+    top: -200px;
+    right: -200px;
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, rgba(255, 102, 0, 0.15) 0%, transparent 70%);
+    /* Strong orange */
+    border-radius: 50%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.slide-page::after {
+    content: "";
+    position: absolute;
+    bottom: -200px;
+    left: -200px;
+    width: 850px;
+    height: 850px;
+    background: radial-gradient(circle, rgba(0, 102, 255, 0.1) 0%, transparent 70%);
+    /* Strong blue */
+    border-radius: 50%;
+    z-index: 1;
+    pointer-events: none;
+}
+
+/* Common Slide Elements */
+.slide-header {
+    margin-bottom: 1.5rem;
+    text-align: left;
+    position: relative;
+    z-index: 10;
+}
+
+.slide-title {
+    font-size: 2rem;
+    letter-spacing: 0.5px;
+    color: var(--color-text-main);
+    text-transform: uppercase;
+    font-weight: 700;
+}
+
+.slide-divider {
+    height: 4px;
+    width: 80px;
+    background: var(--gradient-primary);
+    border-radius: 10px;
+    margin-top: 0.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.slide-content {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    z-index: 10;
+    /* Ensures content stays above gradients */
+}
+
+/* Layout Helpers suitable for Portrait */
+.split-layout-v {
+    display: flex;
+    flex-direction: column;
+    /* Stacked for portrait */
+    gap: 1rem;
+    /* Reduced gap to prevent overflow */
+    flex: 1;
+    /* Allow content to fill space naturally */
+}
+
+/* Horizontal split for space saving */
+.split-layout-h {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    align-items: stretch;
+}
+
+.center-layout {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* Center-aligned for normal components, user friendly */
+    text-align: center;
+}
+
+.valign-center {
+    align-self: center;
+}
+
+/* General Text Styles */
+.lead-text {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: var(--color-text-main);
+    line-height: 1.6;
+}
+
+.body-text,
+.large-body-text {
+    font-size: 1rem;
+    color: var(--color-text-body);
+}
+
+.large-body-text {
+    font-size: 1.15rem;
+    line-height: 1.7;
+}
+
+.sm-text {
+    font-size: 0.9rem;
+}
+
+/* Sub-headers style */
+.box-title,
+.sub-header-style {
+    color: var(--color-text-sub);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    /* Increased margin */
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+    /* Slightly larger */
+}
+
+/* Lists */
+.clean-bullet-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    /* Reduced gap */
+}
+
+.clean-bullet-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 1rem;
+    color: var(--color-text-main);
+    font-weight: 500;
+}
+
+.bullet-icon {
+    color: var(--color-blue);
+    width: 20px;
+    height: 20px;
+    background: rgba(0, 102, 255, 0.1);
+    border-radius: 50%;
+    padding: 3px;
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.legal-list {
+    list-style: decimal;
+    padding-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    font-size: 0.9rem;
+    color: var(--color-text-body);
+}
+
+.legal-list li {
+    line-height: 1.6;
+}
+
+.legal-list li::marker {
+    color: var(--color-blue);
+    font-weight: 700;
+}
+
+.compact-list li {
+    padding: 8px 0;
+    border-bottom: 1px solid rgba(0, 102, 255, 0.08);
+}
+
+.compact-list li:last-child {
+    border-bottom: none;
+}
+
+/* Tables */
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: auto; /* Changed from fixed to auto for better content fitting */
+}
+
+/* Specific column control for 3-column tables (Payment Plans) */
+.data-table.payment-table th:first-child,
+.data-table.payment-table td:first-child {
+    width: 45%;
+}
+
+/* Specific column control for 4-column tables (Ongoing Partnership) */
+.ongoing-table th:nth-child(1), .ongoing-table td:nth-child(1) { width: 25%; }
+.ongoing-table th:nth-child(2), .ongoing-table td:nth-child(2) { width: 40%; }
+.ongoing-table th:nth-child(3), .ongoing-table td:nth-child(3) { width: 15%; }
+.ongoing-table th:nth-child(4), .ongoing-table td:nth-child(4) { width: 20%; }
+
+
+.data-table th,
+.data-table td {
+    padding: 14px;
+    text-align: left;
+    font-size: 0.95rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.data-table th {
+    color: var(--color-blue);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    border-bottom: 2px solid rgba(0, 102, 255, 0.2);
+    position: sticky;
+    top: 0;
+    background: rgba(255, 255, 255, 0.85);
+    /* Glassmorphism header */
+    backdrop-filter: blur(12px);
+    z-index: 10;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background: rgba(0, 102, 255, 0.04);
+    /* Stronger zebra striping */
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 1: COVER
+   -------------------------------------------------------------------------- */
+.cover-page {
+    justify-content: center;
+}
+
+.cover-content {
+    justify-content: space-between;
+    height: 100%;
+    z-index: 10;
+    padding: 3rem;
+}
+
+.agency-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: var(--color-blue);
+    background: rgba(255, 255, 255, 1);
+    padding: 12px 24px;
+    border-radius: 40px;
+    box-shadow: var(--shadow-elevated);
+    /* Stronger shadow */
+}
+
+.presentation-title {
+    font-size: 3.5rem;
+    /* Slightly larger */
+    line-height: 1.1;
+    letter-spacing: -1.5px;
+    margin-bottom: 2rem;
+    /* Clean even spacing */
+    text-transform: uppercase;
+    margin-top: 5rem;
+    /* Clean even spacing */
+    font-weight: 800;
+    /* Bolder */
+}
+
+.cover-intro {
+    font-size: 1.1rem;
+    color: var(--color-text-body);
+    font-weight: 500;
+}
+
+.client-name {
+    font-size: 1.2rem;
+    color: var(--color-text-main);
+    margin-bottom: 0.2rem;
+}
+
+.cover-bottom {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    /* Clean even spacing */
+    text-align: left;
+}
+
+.agency-name {
+    font-size: 1.2rem;
+    color: var(--color-text-main);
+}
+
+.navbar-logo {
+    height: 80px;
+    /* Increased from 45px for better visibility */
+    width: auto;
+    object-fit: contain;
+}
+
+.agency-tagline,
+.agency-contact {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+}
+
+/* Old specific gradients replaced by universal ::before & ::after */
+
+/* --------------------------------------------------------------------------
+   PAGE 2: ABOUT / EXPERTISE
+   -------------------------------------------------------------------------- */
+.expertise-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    /* Two columns to save vertical space */
+    gap: 1rem;
+}
+
+.expertise-card {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem;
+}
+
+.competency-icon {
+    width: 28px;
+    height: 28px;
+    color: var(--color-blue);
+}
+
+.expertise-card h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0px;
+}
+
+.expertise-card p {
+    font-size: 0.95rem;
+    margin-top: 5px;
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 3: OVERVIEW
+   -------------------------------------------------------------------------- */
+.overview-box {
+    width: 100%;
+    padding: 2.5rem;
+    border-radius: 30px;
+    position: relative;
+    border-top: 4px solid transparent;
+    border-image: var(--gradient-primary);
+    border-image-slice: 1;
+}
+
+.large-icon {
+    width: 50px;
+    height: 50px;
+    color: white;
+    background: var(--gradient-primary);
+    padding: 12px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 102, 255, 0.3);
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 4 & 7: GRIDS
+   -------------------------------------------------------------------------- */
+.grid-list-layout,
+.admin-capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+    margin-top: 0.8rem;
+}
+
+.grid-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0.4rem;
+    padding: 1rem 0.8rem;
+    border-radius: 16px;
+    border: 1px solid rgba(0, 102, 255, 0.05);
+}
+
+/* Make orphaned last grid item span full width */
+.grid-list-layout > .grid-item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+}
+
+.grid-icon {
+    width: 36px;
+    height: 36px;
+    color: var(--color-orange);
+}
+
+.admin-card {
+    padding: 1.5rem;
+    border-top: 3px solid transparent;
+    border-image: var(--gradient-primary);
+    border-image-slice: 1;
+}
+
+.admin-icon {
+    width: 30px;
+    height: 30px;
+    color: var(--color-blue);
+    margin-bottom: 0.8rem;
+}
+
+.admin-card h4 {
+    font-size: 1rem;
+    margin-bottom: 0.3rem;
+}
+
+.admin-card p {
+    font-size: 0.85rem;
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 5: FEATURES
+   -------------------------------------------------------------------------- */
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    list-style: none;
+}
+
+.feature-item {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 0.8rem 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(0, 102, 255, 0.1);
+    box-shadow: var(--shadow-soft);
+}
+
+.feature-icon-holder {
+    background: var(--gradient-primary);
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: white;
+    flex-shrink: 0;
+}
+
+.feature-icon-holder i,
+.feature-icon-holder svg {
+    width: 18px;
+    height: 18px;
+}
+
+.feature-details h4 {
+    font-size: 1rem;
+    margin-bottom: 0.1rem;
+}
+
+.feature-details p {
+    font-size: 0.85rem;
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 6: BOOKING
+   -------------------------------------------------------------------------- */
+.integration-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    /* Reduced gap */
+    background: rgba(0, 102, 255, 0.05);
+    color: var(--color-blue);
+    padding: 6px 12px;
+    /* Reduced padding */
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    /* Reduced font size */
+    border: 1px solid rgba(0, 102, 255, 0.15);
+}
+
+.form-mockup {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 102, 0, 0.15);
+    padding: 1.25rem;
+    /* Override global shadow-box padding */
+}
+
+.workflow-diagram {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* Center horizontally if in grid */
+    gap: 5px;
+    /* Reduced gap to prevent overlap */
+    padding: 1.5rem;
+    /* Restored padding since we have horizontal space now */
+    height: 100%;
+}
+
+.flow-node {
+    padding: 10px 20px;
+    background: var(--color-bg-body);
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.flow-node.highlight {
+    background: rgba(0, 102, 255, 0.1);
+    color: var(--color-blue);
+    border-color: rgba(0, 102, 255, 0.3);
+}
+
+.flow-node.final {
+    background: var(--color-blue);
+    color: white;
+}
+
+.flow-arrow {
+    width: 20px;
+    height: 20px;
+    color: var(--color-text-muted);
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 8: TECH STACK
+   -------------------------------------------------------------------------- */
+.tech-stack-container {
+    width: 100%;
+}
+
+.tech-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.tech-label {
+    font-size: 1rem;
+}
+
+.tech-value {
+    font-size: 1rem;
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 9: TIMELINE (Vertical format)
+   -------------------------------------------------------------------------- */
+.timeline-stepper-v {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    position: relative;
+    padding-left: 10px;
+}
+
+.timeline-stepper-v::before {
+    content: '';
+    position: absolute;
+    left: 33px;
+    top: 30px;
+    bottom: 30px;
+    width: 2px;
+    background: linear-gradient(180deg, var(--color-blue), var(--color-orange));
+    opacity: 0.3;
+}
+
+.step-v {
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+    padding: 0.6rem 1rem;
+    background: rgba(255, 255, 255, 0.8);
+    position: relative;
+    z-index: 2;
+}
+
+.step-v.highlight {
+    border-left: 4px solid var(--color-orange);
+}
+
+.step-indicator {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: white;
+    font-size: 1rem;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(0, 102, 255, 0.3);
+}
+
+.step-content-v {
+    flex-grow: 1;
+}
+
+.phase-duration {
+    font-size: 0.8rem;
+    color: var(--color-blue);
+    font-weight: 700;
+    margin-bottom: 0;
+}
+
+.phase-detail {
+    font-size: 0.85rem;
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 10: DELIVERABLES
+   -------------------------------------------------------------------------- */
+.deliverables-list {
+    overflow: hidden;
+    overflow-x: auto;
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 11: PAYMENT
+   -------------------------------------------------------------------------- */
+.payment-boxes-v {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+    align-items: center;
+    /* Centered alignment for UI/UX */
+}
+
+.payment-box-v {
+    width: 80%;
+    /* Resized back to normal */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Center */
+    text-align: center;
+    padding: 2.5rem 2rem;
+    border-radius: 20px;
+    border-left: 6px solid var(--color-blue);
+}
+
+.payment-box-v.highlight-box {
+    border-left-color: var(--color-orange);
+    background: var(--gradient-primary);
+    color: white;
+}
+
+.payment-box-v.highlight-box .payment-desc,
+.payment-box-v.highlight-box .percent,
+.payment-box-v.highlight-box .sm-text {
+    color: white;
+    -webkit-text-fill-color: white;
+}
+
+.percent {
+    font-family: inherit;
+    font-size: 3rem;
+    /* Restored size */
+    color: var(--color-blue);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+}
+
+.payment-desc {
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 12: NEXT STEPS
+   -------------------------------------------------------------------------- */
+.next-steps-list-v {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ns-step {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 1.2rem;
+}
+
+.ns-number {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: var(--color-blue);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+/* --------------------------------------------------------------------------
+   PAGE 13: TERMS
+   -------------------------------------------------------------------------- */
+.terms-layout-v {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+    flex-grow: 1;
+}
+
+.terms-text {
+    padding: 0;
+    margin-bottom: auto;
+}
+
+.terms-text .sub-header-style {
+    margin-bottom: 0.8rem;
+    /* Override global margin */
+}
+
+.signature-area .box-title {
+    margin-bottom: 0.8rem;
+    /* Override global margin */
+}
+
+.sig-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    /* Reduced gap */
+}
+
+.sig-block {
+    padding: 1rem 1.5rem 1rem 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.sig-line {
+    width: 100%;
+    height: 2px;
+    background: var(--gradient-primary);
+    margin-bottom: 10px;
+}
+
+.sig-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: var(--color-blue);
+    font-weight: 700;
+}
+
+.sig-company {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.sig-date {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+}
+
+/* --------------------------------------------------------------------------
+   PRINT OPTIMIZATIONS (A4 Portrait)
+   -------------------------------------------------------------------------- */
+@page {
+    size: A4 portrait;
+    margin: 0; /* Removing browser default margins for full control */
+}
+
+@media print {
+    :root {
+        /* Reduce padding to give more vertical room for content */
+        --page-padding: 10mm 15mm;
+        --color-bg-body: #ffffff;
+    }
+
+    /* Force background colors and images to print in all browsers */
+    * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+    }
+
+    /* Remove all animation/hover effects for print stability */
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    html, body {
+        width: 210mm !important;
+        height: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #ffffff !important;
+        display: block !important;
+    }
+
+    body {
+        gap: 0 !important; /* Remove the 4rem gap used for web view */
+    }
+
+    /* Tighten spacing for dense pages */
+    .slide-content {
+        gap: 0.2rem !important;
+    }
+
+    .slide-header {
+        margin-bottom: 0.4rem !important;
+    }
+
+    .slide-title {
+        font-size: 1.4rem !important;
+    }
+
+
+    .slide-divider {
+        margin-top: 0.4rem !important;
+        margin-bottom: 0.4rem !important;
+    }
+
+    .deliverables-list {
+        margin-bottom: 0.25rem !important;
+    }
+
+    .deliverables-list {
+        margin-bottom: 0.5rem !important;
+    }
+
+
+    .global-gradient-bg {
+        display: none !important;
+    }
+
+    /* PDF-safe fallback: Chromium PDF can drop backdrop-filter layers */
+    .glass-panel {
+        backdrop-filter: none !important;
+        -webkit-backdrop-filter: none !important;
+        background: rgba(255, 255, 255, 1) !important; /* Solid background for print */
+        border: 1px solid rgba(0, 0, 0, 0.1) !important;
+        box-shadow: none !important;
+    }
+
+    .slide-page {
+        display: flex !important;
+        flex-direction: column !important;
+        box-shadow: none !important;
+        page-break-after: always !important;
+        page-break-inside: avoid !important;
+        break-after: page !important;
+        break-inside: avoid !important;
+        
+        /* Strict A4 measurements */
+        width: 210mm !important;
+        height: 297mm !important;
+        min-height: 297mm !important;
+        max-height: 297mm !important;
+        
+        box-sizing: border-box !important;
+        margin: 0 !important;
+        padding: var(--page-padding) !important;
+        border: none !important;
+        border-radius: 0 !important;
+        position: relative !important;
+        overflow: hidden !important; /* Stop text/gradients from spilling over */
+        background: white !important;
+    }
+
+    /* Universal Slide Gradients fallbacks for print */
+    .slide-page::before,
+    .slide-page::after {
+        opacity: 0.25 !important;
+        z-index: 1 !important;
+    }
+
+    /* Ensure icons grow/shrink appropriately */
+    [data-lucide] {
+        display: inline-block !important;
+        flex-shrink: 0 !important;
+    }
+
+    /* Prevent print engines from applying hover transforms */
+    .shadow-box {
+        box-shadow: none !important;
+        border: 1px solid rgba(0, 0, 0, 0.08) !important;
+        background: #ffffff !important;
+        transform: none !important;
+        break-inside: avoid !important;
+    }
+
+    .shadow-box.highlight {
+        background: var(--gradient-primary) !important;
+        color: white !important;
+        border: none !important;
+    }
+
+    /* Sticky headers break PDF layouts; reset them */
+    .data-table th {
+        position: static !important;
+        top: auto !important;
+        background: #f8faff !important;
+        border-bottom: 2px solid #0066ff !important;
+    }
+
+    /* Avoid awkward internal splits for all logical blocks */
+    .grid-item,
+    .feature-item,
+    .admin-card,
+    .step-v,
+    .ns-step,
+    table,
+    tr,
+    .cover-bottom,
+    .signature-area {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+
+    /* Font size refinements for print clarity */
+    .slide-title {
+        font-size: 1.8rem !important;
+    }
+
+    .presentation-title {
+        font-size: 3rem !important;
+        color: var(--color-blue) !important; /* Ensure visibility */
+    }
+
+    .lead-text {
+        font-size: 1.05rem !important;
+    }
+
+    /* Scaling factor for tables to ensure they don't overflow */
+    .data-table {
+        font-size: 0.8rem !important;
+        width: 100% !important;
+    }
+
+    .data-table th, 
+    .data-table td {
+        padding: 6px 8px !important;
+    }
+
+    .integration-badge {
+        margin-bottom: 0.5rem !important;
+        padding: 4px 10px !important;
+    }
+
+    .shadow-box {
+        padding: 12px !important;
+    }
+
+
+    .legal-list {
+        font-size: 0.75rem !important;
+        gap: 0.2rem !important;
+    }
+
+    .legal-list li {
+        line-height: 1.3 !important;
+    }
+
+    .sig-grid {
+        gap: 0.5rem !important;
+    }
+
+    .sig-block {
+        padding: 0.5rem !important;
+    }
+
+    .signature-area {
+        margin-top: 0.5rem !important;
+    }
+
+    /* Fix for cover page vertical alignment in print */
+    .cover-content {
+        padding: 3rem !important;
+        height: 100% !important;
+        justify-content: space-between !important;
+    }
+
+
+    /* Clear the page break from the final slide */
+    .slide-page:last-of-type {
+        page-break-after: auto !important;
+        break-after: auto !important;
+    }
+}
+ 

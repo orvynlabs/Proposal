@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Development Proposal - OrvynLabs</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Using Lucide Icons for clean, modern symbols -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <!-- Background Decor -->
+    <div class="global-gradient-bg"></div>
+
+    <!-- Page 1: Cover Page -->
+    <section class="slide-page cover-page">
+        <div class="slide-content cover-content glass-panel"
+            style="text-align: center; display: flex; flex-direction: column; justify-content: center; align-items: center; border-radius: 20px; border: 1px solid rgba(255,255,255,0.8); background: rgba(255,255,255,0.7); backdrop-filter: blur(15px); padding: 3rem;">
+            <div class="cover-top" style="margin-bottom: auto; width: 100%; display: flex; justify-content: center;">
+                <div class="agency-logo"
+                    style="padding: 0; background: transparent; box-shadow: none; display: flex; align-items: center; justify-content: center; gap: 10px;">
+                    <img src="assets/logo.png" alt="OrvynLabs Logo" class="navbar-logo"
+                        style="height: 40px; width: auto;">
+                    <span
+                        style="font-size: 1.8rem; font-weight: 800; color: var(--color-text-main); letter-spacing: -0.5px; line-height: 1; font-family: 'Outfit', sans-serif;">ORVYN
+                        <span style="color: var(--color-blue);">LABS</span></span>
+                </div>
+            </div>
+
+            <div class="cover-middle"
+                style="flex: 2; display: flex; flex-direction: column; justify-content: center; align-items: center;">
+                <h1 class="presentation-title"
+                    style="font-size: 3.2rem; background: var(--gradient-primary); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; margin: 0; line-height: 1.2; padding-bottom: 10px;">
+                    WEBSITE DEVELOPMENT<br>PROPOSAL</h1>
+                <div class="title-divider"
+                    style="margin: 1.25rem auto; width: 60px; height: 5px; background: var(--gradient-primary); border-radius: 8px;">
+                </div>
+                <p class="cover-intro mt-4"
+                    style="max-width: 600px; font-size: 1.1rem; margin-top: 0.5rem; color: var(--color-text-body); font-weight: 500; line-height: 1.6;">
+                    A clear blueprint to elevate your online presence, drive direct bookings, and craft an unforgettable
+                    digital brand experience.</p>
+            </div>
+
+            <div class="cover-bottom"
+                style="margin-top: auto; width: 100%; display: flex; justify-content: space-between; text-align: left; padding: 1.5rem 2rem; background: rgba(255,255,255,0.8); border-radius: 16px; box-shadow: 0 4px 15px rgba(0,0,0,0.03);">
+                <div class="client-block">
+                    <p class="subtitle"
+                        style="text-transform: uppercase; font-size: 0.75rem; letter-spacing: 1.2px; color: var(--color-blue); font-weight: 700; margin-bottom: 0.25rem;">
+                        Prepared exclusively for</p>
+                    <h2 class="client-name" style="font-size: 1.4rem; margin-bottom: 0px;">Breeze Garden Resort</h2>
+                    <p class="date-text" style="font-size: 0.9rem; color: var(--color-text-body); font-weight: 500;">
+                        March 2026</p>
+                </div>
+                <div class="agency-block" style="text-align: right;">
+                    <p class="subtitle"
+                        style="text-transform: uppercase; font-size: 0.75rem; letter-spacing: 1.2px; color: var(--color-orange); font-weight: 700; margin-bottom: 0.25rem;">
+                        Prepared by</p>
+                    <p class="agency-name" style="font-size: 1.2rem; margin-bottom: 0px;"><strong>OrvynLabs</strong></p>
+                    <p class="agency-tagline"
+                        style="font-size: 0.9rem; font-weight: 500; color: var(--color-text-body);">Digital Product &
+                        Growth Studio</p>
+                    <p class="agency-contact"
+                        style="font-size: 0.85rem; margin-top: 0.25rem; color: var(--color-text-body);">
+                        orvynlabs@gmail.com | +91 9496022026 | orvynlabs.in</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 2: About OrvynLabs -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">ABOUT ORVYNLABS</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content split-layout-v">
+            <div class="intro-section shadow-box glass-panel">
+                <h3 class="box-title">Our Identity</h3>
+                <p class="large-body-text">OrvynLabs is a creative digital agency led by an <strong>expert
+                        team of developers and designers</strong>. We build fast, modern websites and applications,
+                    especially for the hospitality and e-commerce industries.
+                </p>
+                <p class="body-text mt-4">We use top-tier technology like
+                    <strong>Next.js, Node.js, and MongoDB</strong> to make sure your business stays ahead of the
+                    competition.
+                </p>
+            </div>
+
+            <div class="expertise-section">
+                <h3 class="sub-header-style mb-4">Core Competencies</h3>
+                <div class="expertise-grid">
+                    <div class="expertise-card shadow-box">
+                        <i data-lucide="code-2" class="competency-icon"></i>
+                        <h4>Custom Development</h4>
+                        <p>Building fast, secure websites using React/Next.js, Node.js, and MongoDB.</p>
+                    </div>
+                    <div class="expertise-card shadow-box">
+                        <i data-lucide="layout-template" class="competency-icon"></i>
+                        <h4>UI/UX Design</h4>
+                        <p>Creating modern layouts with a focus on glassmorphism and clean typography.</p>
+                    </div>
+                    <div class="expertise-card shadow-box">
+                        <i data-lucide="package" class="competency-icon"></i>
+                        <h4>Business Tools</h4>
+                        <p>Developing custom admin dashboards for inventory, pricing, and bookings.</p>
+                    </div>
+                    <div class="expertise-card shadow-box">
+                        <i data-lucide="network" class="competency-icon"></i>
+                        <h4>Strategic Integrations</h4>
+                        <p>Implementing secure payment gateways like Razorpay and direct WhatsApp channels.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 3: Project Overview -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">PROJECT OVERVIEW</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content center-layout">
+            <div class="overview-box glass-panel">
+                <i data-lucide="target" class="large-icon"></i>
+                <h3 class="box-title">The Objective</h3>
+                <p class="large-body-text text-center">Our main goal is to build a beautiful and fast website for
+                    <strong>Breeze Garden Resort</strong>. This new website will act as your digital front door, showing
+                    off the luxury of your resort and making it incredibly easy for guests to explore and book a stay.
+                </p>
+
+                <div class="key-outcomes mt-4">
+                    <h4 class="sub-header-style">Project Goals</h4>
+                    <ul class="clean-bullet-list mt-4 text-left">
+                        <li><i data-lucide="chevron-right" class="bullet-icon sm"></i> Get more direct bookings by
+                            making the reservation process simple and clear.</li>
+                        <li><i data-lucide="chevron-right" class="bullet-icon sm"></i> Make your brand look premium with
+                            stunning design and great layouts.</li>
+                        <li><i data-lucide="chevron-right" class="bullet-icon sm"></i> Give your team an easy-to-use
+                            custom dashboard to manage the website.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 4: Website Pages -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">SITE ARCHITECTURE</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+            <p class="lead-text mb-4">A clear website structure to guide visitors from the home page to booking a stay.
+            </p>
+            <div class="grid-list-layout">
+                <div class="grid-item shadow-box">
+                    <i data-lucide="home" class="grid-icon"></i>
+                    <h4>Home Page</h4>
+                    <p class="sm-text">A beautiful first impression of the resort.</p>
+                </div>
+                <div class="grid-item shadow-box">
+                    <i data-lucide="info" class="grid-icon"></i>
+                    <h4>About Us</h4>
+                    <p class="sm-text">The story and unique features of Breeze Garden.</p>
+                </div>
+                <div class="grid-item shadow-box">
+                    <i data-lucide="bed-double" class="grid-icon"></i>
+                    <h4>Rooms</h4>
+                    <p class="sm-text">Details of rooms, amenities, and pricing.</p>
+                </div>
+                <div class="grid-item shadow-box">
+                    <i data-lucide="image" class="grid-icon"></i>
+                    <h4>Photo Gallery</h4>
+                    <p class="sm-text">A stunning gallery of your property.</p>
+                </div>
+                <div class="grid-item shadow-box">
+                    <i data-lucide="map-pin" class="grid-icon"></i>
+                    <h4>Local Attractions</h4>
+                    <p class="sm-text">A guide to nearby places to visit.</p>
+                </div>
+                <div class="grid-item shadow-box">
+                    <i data-lucide="mail" class="grid-icon"></i>
+                    <h4>Contact & Booking</h4>
+                    <p class="sm-text">An easy form for guest booking requests.</p>
+                </div>
+                <div class="grid-item shadow-box">
+                    <i data-lucide="mouse-pointer-click" class="grid-icon"></i>
+                    <h4>Call-to-Action Strategy</h4>
+                    <p class="sm-text">Every page dynamically funnels users toward the booking system to maximize
+                        conversions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 5: Core Website Features -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">CORE PLATFORM FEATURES</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+            <p class="lead-text">Great features designed to give your guests the best possible experience.
+            </p>
+            <ul class="feature-list mt-4">
+                <li class="feature-item">
+                    <div class="feature-icon-holder"><i data-lucide="smartphone"></i></div>
+                    <div class="feature-details">
+                        <h4>Mobile Friendly</h4>
+                        <p>Perfectly responsive with touch-optimized navigation and adaptive image loading for slow
+                            mobile connections.</p>
+                    </div>
+                </li>
+                <li class="feature-item">
+                    <div class="feature-icon-holder"><i data-lucide="images"></i></div>
+                    <div class="feature-details">
+                        <h4>Room Details</h4>
+                        <p>High-quality photos, clear lists of amenities, and easy-to-read pricing for every room.</p>
+                    </div>
+                </li>
+                <li class="feature-item">
+                    <div class="feature-icon-holder"><i data-lucide="camera"></i></div>
+                    <div class="feature-details">
+                        <h4>Fast Photo Gallery</h4>
+                        <p>Beautiful images that load instantly so guests can quickly see the resort experience.</p>
+                    </div>
+                </li>
+                <li class="feature-item">
+                    <div class="feature-icon-holder"><i data-lucide="compass"></i></div>
+                    <div class="feature-details">
+                        <h4>Local Guide</h4>
+                        <p>Show guests what to do around the resort to keep them excited about their stay.</p>
+                    </div>
+                </li>
+                <li class="feature-item">
+                    <div class="feature-icon-holder"><i data-lucide="zap"></i></div>
+                    <div class="feature-details">
+                        <h4>Smooth Animations</h4>
+                        <p>Nice touches and smooth scrolling that make your website feel premium.</p>
+                    </div>
+                </li>
+                <li class="feature-item">
+                    <div class="feature-icon-holder"><i data-lucide="bar-chart"></i></div>
+                    <div class="feature-details">
+                        <h4>SEO Foundation</h4>
+                        <p>Built with Schema markup for hotels, Open Graph tags for social sharing, and Google Analytics
+                            4 (GA4) integration.</p>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Page 6: Booking Inquiry System -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">BOOKING SYSTEM</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+            <div class="inquiry-header mb-4">
+                <p class="body-text">Our booking form safely collects guest details. All requests are sent directly to
+                    your phone via <strong>WhatsApp.</strong> It also features a <strong>Lead Fallback</strong>—if
+                    WhatsApp is ever unavailable, the data is securely saved in a MongoDB database for you to view
+                    later.</p>
+                <div style="display: flex; gap: 10px; margin-top: 1rem;">
+                    <div class="integration-badge">
+                        <i data-lucide="message-circle" class="whatsapp-icon"></i> Direct WhatsApp Messaging
+                    </div>
+                    <div class="integration-badge"
+                        style="background: rgba(255, 102, 0, 0.05); color: var(--color-orange); border-color: rgba(255, 102, 0, 0.15);">
+                        <i data-lucide="database" class="whatsapp-icon" style="color: var(--color-orange);"></i> MongoDB
+                        Lead Database
+                    </div>
+                </div>
+            </div>
+
+            <div class="split-layout-h mt-5">
+                <div class="form-mockup shadow-box glass-panel">
+                    <h4 class="form-title">Information Collected:</h4>
+                    <p class="sm-text mb-4">The form will check these details to avoid spam and mistakes:</p>
+                    <ul class="clean-bullet-list compact-list">
+                        <li><i data-lucide="user" class="bullet-icon sm"></i> Guest Name</li>
+                        <li><i data-lucide="phone" class="bullet-icon sm"></i> Phone Number</li>
+                        <li><i data-lucide="calendar-check" class="bullet-icon sm"></i> Check-in Date</li>
+                        <li><i data-lucide="calendar-off" class="bullet-icon sm"></i> Check-out Date</li>
+                        <li><i data-lucide="bed" class="bullet-icon sm"></i> Room Choice</li>
+                    </ul>
+                </div>
+                <div class="workflow-diagram shadow-box center-layout">
+                    <h4 class="sub-header-style mb-4">How It Works</h4>
+                    <div class="flow-nodes">
+                        <div class="flow-node">Guest Inputs Details</div>
+                        <i data-lucide="arrow-down" class="flow-arrow"></i>
+                        <div class="flow-node highlight">System Checks Details</div>
+                        <div class="flow-node final">Message Sent to WhatsApp & Database</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 7: Admin Dashboard -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">ADMIN DASHBOARD</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+            <p class="body-text mb-4">A simple and secure control panel built just for your resort staff. Now you can
+                update your website easily without needing a developer.</p>
+
+            <div class="admin-capabilities-grid">
+                <div class="admin-card glass-panel shadow-box">
+                    <i data-lucide="upload-cloud" class="admin-icon"></i>
+                    <h4>Manage Photos</h4>
+                    <p>Easily upload new gallery photos. The system makes them web-ready automatically.</p>
+                </div>
+                <div class="admin-card glass-panel shadow-box">
+                    <i data-lucide="tag" class="admin-icon"></i>
+                    <h4>Set Pricing</h4>
+                    <p>Update room prices instantly across the whole website with one click.</p>
+                </div>
+                <div class="admin-card glass-panel shadow-box">
+                    <i data-lucide="calendar-clock" class="admin-icon"></i>
+                    <h4>Seasonal Rates</h4>
+                    <p>Easily manage price drops or increases for the high and low seasons.</p>
+                </div>
+                <div class="admin-card glass-panel shadow-box">
+                    <i data-lucide="calendar-x" class="admin-icon"></i>
+                    <h4>Manage Availability</h4>
+                    <p>Block out fully booked dates so guests know exactly when rooms are free.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 8: Technology Stack -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">WHAT WE USE</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content center-layout">
+            <p class="lead-text">We use the best modern tools to make sure your website is fast, secure, and ready to
+                grow.</p>
+            <div class="tech-stack-container mt-4">
+                <div class="tech-row glass-panel shadow-box">
+                    <div class="tech-label">Website Framework</div>
+                    <div class="tech-value">React / Next.js</div>
+                </div>
+                <div class="tech-row glass-panel shadow-box">
+                    <div class="tech-label">Server & API</div>
+                    <div class="tech-value">Node.js</div>
+                </div>
+                <div class="tech-row glass-panel shadow-box">
+                    <div class="tech-label">Database</div>
+                    <div class="tech-value">MongoDB</div>
+                </div>
+                <div class="tech-row glass-panel shadow-box">
+                    <div class="tech-label">Hosting Setup</div>
+                    <div class="tech-value">Vercel Cloud Hosting</div>
+                </div>
+                <div class="tech-row glass-panel shadow-box">
+                    <div class="tech-label">Security Details</div>
+                    <div class="tech-value">SSL Encryption & Safety Checks</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 9: Project Timeline -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">TIMELINE</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+            <div class="timeline-header shadow-box glass-panel mb-4">
+                <strong>Estimated Time:</strong> Ready in 4 Weeks
+            </div>
+            <p class="body-text mb-4">Our process is fast but ensures top-quality results at every step.</p>
+
+            <div class="timeline-stepper-v">
+                <div class="step-v shadow-box">
+                    <div class="step-indicator">1</div>
+                    <div class="step-content-v">
+                        <h4>Phase 1: Planning & Setup</h4>
+                        <p class="phase-duration">2 Days</p>
+                        <p class="phase-detail">Gathering details and planning the website structure. <strong
+                                style="color:var(--color-blue);">(Client Checkpoint: Asset Handoff)</strong></p>
+                    </div>
+                </div>
+
+                <div class="step-v shadow-box">
+                    <div class="step-indicator">2</div>
+                    <div class="step-content-v">
+                        <h4>Phase 2: Designing</h4>
+                        <p class="phase-duration">3–4 Days</p>
+                        <p class="phase-detail">Creating beautiful mockups for your approval. <strong
+                                style="color:var(--color-blue);">(Client Checkpoint: Design Sign-off)</strong></p>
+                    </div>
+                </div>
+
+                <div class="step-v shadow-box">
+                    <div class="step-indicator">3</div>
+                    <div class="step-content-v">
+                        <h4>Phase 3: Building</h4>
+                        <p class="phase-duration">7–10 Days</p>
+                        <p class="phase-detail">Writing the code and connecting the admin dashboard. <strong
+                                style="color:var(--color-blue);">(Client Checkpoint: Feature Review)</strong></p>
+                    </div>
+                </div>
+
+                <div class="step-v shadow-box">
+                    <div class="step-indicator">4</div>
+                    <div class="step-content-v">
+                        <h4>Phase 4: Testing</h4>
+                        <p class="phase-duration">2 Days</p>
+                        <p class="phase-detail">Checking everything on phones and computers to ensure it's perfect.
+                            <strong style="color:var(--color-blue);">(Client Checkpoint: Final QA)</strong>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="step-v shadow-box highlight">
+                    <div class="step-indicator">5</div>
+                    <div class="step-content-v">
+                        <h4>Phase 5: Going Live</h4>
+                        <p class="phase-duration">1 Day</p>
+                        <p class="phase-detail">Connecting your domain name and launching the site to the public.
+                            <strong style="color:var(--color-white);">(Client Checkpoint: Post-Deployment
+                                Handover)</strong>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 10: Deliverables -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">WHAT WE DELIVER</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+            <p class="lead-text mb-4">Here is exactly what Breeze Garden Resort will receive upon completion.</p>
+            <div class="deliverables-list shadow-box glass-panel">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Deliverable</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Live Website</strong></td>
+                            <td>Fully working, fast, and mobile-friendly custom website.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Admin Dashboard</strong></td>
+                            <td>Secure area where staff can easily edit the website content.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Photo Manager</strong></td>
+                            <td>Easy system to upload and manage gallery photos.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Pricing System</strong></td>
+                            <td>Logic to set and automatically change seasonal room prices.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Availability Calendar</strong></td>
+                            <td>A way to block out booked dates so guests know what's open.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>WhatsApp Chat</strong></td>
+                            <td>Instant booking requests sent right to your phone.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Secure Hosting</strong></td>
+                            <td>Complete setup on a safe, fast cloud server.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 11: Payment Plan — 1 Year Domain -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">PAYMENT PLAN — 1 YEAR DOMAIN</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+
+
+            <!-- Plan Badge -->
+            <div style="display: flex; gap: 10px; margin-bottom: 1.5rem;">
+                <div class="integration-badge"
+                    style="background: rgba(0, 102, 255, 0.08); color: var(--color-blue); border-color: rgba(0, 102, 255, 0.2); font-size: 0.9rem; padding: 8px 16px;">
+                    <i data-lucide="calendar" style="width: 16px; height: 16px;"></i> 1-Year Plan
+                </div>
+            </div>
+
+            <!-- Unified Payment Table -->
+            <div class="deliverables-list shadow-box glass-panel">
+                <table class="data-table payment-table">
+                    <thead>
+                        <tr>
+                            <th colspan="3" style="background: rgba(0, 102, 255, 0.05); text-align: center; color: var(--color-blue);">I. INITIAL INVESTMENT</th>
+                        </tr>
+                        <tr>
+                            <th>Phase / Deliverable</th>
+                            <th>Provider</th>
+                            <th style="text-align: right;">Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Professional Service Fee</strong></td>
+                            <td>OrvynLabs</td>
+                            <td style="text-align: right;">₹8,000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Domain Name (.com)</strong></td>
+                            <td>1-Year Plan</td>
+                            <td style="text-align: right;">₹905</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Web Hosting (Next.js)</strong></td>
+                            <td>Vercel</td>
+                            <td style="text-align: right; color: #16a34a;">FREE</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Database & Admin Tools</strong></td>
+                            <td>MongoDB Atlas</td>
+                            <td style="text-align: right; color: #16a34a;">FREE Tier*</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td colspan="2" style="font-weight: 700; color: var(--color-blue); background: rgba(0, 102, 255, 0.02);">TOTAL INITIAL INVESTMENT</td>
+                            <td style="text-align: right; font-weight: 700; color: var(--color-blue); background: rgba(0, 102, 255, 0.02);">₹8,905</td>
+                        </tr>
+                        <tr>
+                            <th colspan="3" style="background: rgba(255, 102, 0, 0.05); text-align: center; color: var(--color-orange); border-top: 2px solid rgba(0,0,0,0.05);">II. RECURRING COSTS (YEARLY)</th>
+                        </tr>
+                        <tr>
+                            <td><strong>Domain Renewal (.com)</strong></td>
+                            <td>Yearly</td>
+                            <td style="text-align: right;">₹1,299 / yr</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hosting & Database</strong></td>
+                            <td>Permanent</td>
+                            <td style="text-align: right; color: #16a34a;">₹0*</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bug Fix Warranty</strong></td>
+                            <td>8 Months</td>
+                            <td style="text-align: right; color: #16a34a;">FREE</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="sm-text" style="margin-top: 0.8rem; opacity: 0.8; font-size: 0.8rem; line-height: 1.4;">* Renewal costs are paid to the domain registrar. Hosting/Database are free-tier based; client responsible for any future platform upgrades if required.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 11b: Payment Plan — 2 Year Domain -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">PAYMENT PLAN — 2 YEAR DOMAIN</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+
+            <!-- Plan Badge -->
+            <div style="display: flex; gap: 10px; margin-bottom: 1.5rem;">
+                <div class="integration-badge"
+                    style="background: rgba(0, 102, 255, 0.08); color: var(--color-blue); border-color: rgba(0, 102, 255, 0.2); font-size: 0.9rem; padding: 8px 16px;">
+                    <i data-lucide="calendar-range" style="width: 16px; height: 16px;"></i> 2-Year Plan
+                </div>
+            </div>
+
+            <!-- Unified Payment Table -->
+            <div class="deliverables-list shadow-box glass-panel">
+                <table class="data-table payment-table">
+                    <thead>
+                        <tr>
+                            <th colspan="3" style="background: rgba(0, 102, 255, 0.05); text-align: center; color: var(--color-blue);">I. INITIAL INVESTMENT</th>
+                        </tr>
+                        <tr>
+                            <th>Phase / Deliverable</th>
+                            <th>Provider</th>
+                            <th style="text-align: right;">Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Professional Service Fee</strong></td>
+                            <td>OrvynLabs</td>
+                            <td style="text-align: right;">₹8,000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Domain Name (.com)</strong></td>
+                            <td>2-Year Plan</td>
+                            <td style="text-align: right;">₹2,163</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Web Hosting (Next.js)</strong></td>
+                            <td>Vercel</td>
+                            <td style="text-align: right; color: #16a34a;">FREE</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Database & Admin Tools</strong></td>
+                            <td>MongoDB Atlas</td>
+                            <td style="text-align: right; color: #16a34a;">FREE Tier*</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td colspan="2" style="font-weight: 700; color: var(--color-blue); background: rgba(0, 102, 255, 0.02);">TOTAL INITIAL INVESTMENT</td>
+                            <td style="text-align: right; font-weight: 700; color: var(--color-blue); background: rgba(0, 102, 255, 0.02);">₹10,163</td>
+                        </tr>
+                        <tr>
+                            <th colspan="3" style="background: rgba(255, 102, 0, 0.05); text-align: center; color: var(--color-orange); border-top: 2px solid rgba(0,0,0,0.05);">II. RECURRING COSTS (YEARLY)</th>
+                        </tr>
+                        <tr>
+                            <td><strong>Domain Renewal (.com)</strong></td>
+                            <td>Starts Year 3</td>
+                            <td style="text-align: right;">₹1,299 / yr</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hosting & Database</strong></td>
+                            <td>Permanent</td>
+                            <td style="text-align: right; color: #16a34a;">₹0*</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bug Fix Warranty</strong></td>
+                            <td>8 Months</td>
+                            <td style="text-align: right; color: #16a34a;">FREE</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="sm-text" style="margin-top: 0.8rem; opacity: 0.8; font-size: 0.8rem; line-height: 1.4;">* The 2-year plan secures your domain name for 24 months. Subsequent renewal charges applied by the registrar only after year 2.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 11c: Payment Plan — 3 Year Domain -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">PAYMENT PLAN — 3 YEAR DOMAIN</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+
+
+            <!-- Plan Badges -->
+            <div style="display: flex; gap: 10px; margin-bottom: 1.5rem;">
+                <div class="integration-badge"
+                    style="background: rgba(0, 102, 255, 0.08); color: var(--color-blue); border-color: rgba(0, 102, 255, 0.2); font-size: 0.9rem; padding: 8px 16px;">
+                    <i data-lucide="calendar-check" style="width: 16px; height: 16px;"></i> 3-Year Plan
+                </div>
+                <div class="integration-badge"
+                    style="background: rgba(255, 102, 0, 0.08); color: var(--color-orange); border-color: rgba(255, 102, 0, 0.2); font-size: 0.9rem; padding: 8px 16px;">
+                    <i data-lucide="star" style="width: 16px; height: 16px;"></i> Best Value
+                </div>
+            </div>
+
+            <!-- Unified Payment Table -->
+            <div class="deliverables-list shadow-box glass-panel">
+                <table class="data-table payment-table">
+                    <thead>
+                        <tr>
+                            <th colspan="3" style="background: rgba(0, 102, 255, 0.05); text-align: center; color: var(--color-blue);">I. INITIAL INVESTMENT</th>
+                        </tr>
+                        <tr>
+                            <th>Phase / Deliverable</th>
+                            <th>Provider</th>
+                            <th style="text-align: right;">Amount</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Professional Service Fee</strong></td>
+                            <td>OrvynLabs</td>
+                            <td style="text-align: right;">₹8,000</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Domain Name (.com)</strong></td>
+                            <td>3-Year Plan</td>
+                            <td style="text-align: right;">₹3,363</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Web Hosting (Next.js)</strong></td>
+                            <td>Vercel</td>
+                            <td style="text-align: right; color: #16a34a;">FREE</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Database & Admin Tools</strong></td>
+                            <td>MongoDB Atlas</td>
+                            <td style="text-align: right; color: #16a34a;">FREE Tier*</td>
+                        </tr>
+                        <tr class="total-row">
+                            <td colspan="2" style="font-weight: 700; color: var(--color-blue); background: rgba(0, 102, 255, 0.02);">TOTAL INITIAL INVESTMENT</td>
+                            <td style="text-align: right; font-weight: 700; color: var(--color-blue); background: rgba(0, 102, 255, 0.02);">₹11,363</td>
+                        </tr>
+                        <tr>
+                            <th colspan="3" style="background: rgba(255, 102, 0, 0.05); text-align: center; color: var(--color-orange); border-top: 2px solid rgba(0,0,0,0.05);">II. RECURRING COSTS (YEARLY)</th>
+                        </tr>
+                        <tr>
+                            <td><strong>Domain Renewal (.com)</strong></td>
+                            <td>Starts Year 4</td>
+                            <td style="text-align: right;">₹1,299 / yr</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hosting & Database</strong></td>
+                            <td>Permanent</td>
+                            <td style="text-align: right; color: #16a34a;">₹0*</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Bug Fix Warranty</strong></td>
+                            <td>8 Months</td>
+                            <td style="text-align: right; color: #16a34a;">FREE</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="sm-text" style="margin-top: 0.8rem; opacity: 0.8; font-size: 0.8rem; line-height: 1.4;">* The 3-year plan is the most cost-effective, securing your domain identity until 2029. Standard renewal charges apply only after year 3.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 12: Future & Ongoing Costs -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">ONGOING PARTNERSHIP</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+            <p class="lead-text mb-4">A transparent overview of future recurring costs required to keep your platform
+                running smoothly after launch.</p>
+            <div class="deliverables-list shadow-box glass-panel">
+                <table class="data-table ongoing-table">
+                    <thead>
+                        <tr>
+                            <th>Service</th>
+                            <th>Description</th>
+                            <th>Billing Cycle</th>
+                            <th style="text-align: right;">Estimated Cost</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Domain Name Renewal</strong></td>
+                            <td>Registration fee for your custom `.com` or `.in` address.</td>
+                            <td>Yearly</td>
+                            <td style="text-align: right;">₹1,299/yr</td>
+                        </tr>
+                        <tr>
+                            <td><strong>High-Speed Cloud Hosting</strong></td>
+                            <td>Vercel (Free Tier) - Maintenance of the live platform.</td>
+                            <td>Permanent</td>
+                            <td style="text-align: right; color: #16a34a;">₹0*</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Database & Storage</strong></td>
+                            <td>MongoDB Atlas (Free Tier) - Storage for guest inquiries.</td>
+                            <td>Permanent</td>
+                            <td style="text-align: right; color: #16a34a;">₹0*</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Security & SSL Certificate</strong></td>
+                            <td>Automated encryption to keep user data safe.</td>
+                            <td>Yearly</td>
+                            <td style="text-align: right; color: #16a34a;">FREE</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Maintenance & Updates (Optional)</strong></td>
+                            <td>On-call development support for adding new features or monthly content edits.</td>
+                            <td>Monthly</td>
+                            <td style="text-align: right; color: var(--color-blue); font-weight: 700;">Custom Quote</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <p class="sm-text" style="margin-top: 1rem; opacity: 0.7;">* Hosting and Database are provided via
+                    Free-Tiers to minimize recurring costs. If project usage grows beyond free limits or if providers
+                    alter their free policies, the client will be responsible for plan upgrades.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 13: Exclusive Extras -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">EXCLUSIVE EXTRAS</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+            <p class="lead-text mb-4">As a commitment to Breeze Garden Resort's long-term success, we are including
+                these premium bonuses free of charge.</p>
+
+            <div class="grid-list-layout mt-4" style="grid-template-columns: 1fr;">
+                <div class="grid-item shadow-box highlight"
+                    style="flex-direction: row; align-items: center; text-align: left; padding: 2rem;">
+                    <i data-lucide="shield-check" class="grid-icon"
+                        style="color: white; width: 60px; height: 60px;"></i>
+                    <div style="color: white;">
+                        <h4 style="font-size: 1.5rem; margin-bottom: 0.5rem;" class="text-white">8 Months of Free
+                            Bug Warranty</h4>
+                        <p class="sm-text text-white opacity-80" style="font-size: 1rem; line-height: 1.5;">Enjoy
+                            absolute peace of mind. For the first 8 months after launch, we include <strong>free bug
+                                fixes, security
+                                patches, and core framework updates</strong>. Please note that requesting any new
+                            features or design changes during this period will be billed separately.</p>
+                    </div>
+                </div>
+
+                <div class="grid-item shadow-box glass-panel"
+                    style="flex-direction: row; align-items: center; text-align: left; padding: 2rem;">
+                    <i data-lucide="printer" class="grid-icon" style="width: 60px; height: 60px;"></i>
+                    <div>
+                        <h4 style="font-size: 1.5rem; margin-bottom: 0.5rem;">2 Custom Marketing Posters</h4>
+                        <p class="sm-text" style="font-size: 1rem; line-height: 1.5;">To help promote your new digital
+                            presence, our design team will create two stunning, print-ready marketing posters
+                            highlighting your property and new website.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 14: Next Steps -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">NEXT STEPS</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content">
+            <p class="lead-text mb-4">Ready to get started? Here are the next steps.</p>
+            <div class="next-steps-list-v">
+                <div class="ns-step glass-panel shadow-box">
+                    <div class="ns-number">1</div>
+                    <div class="ns-content">
+                        <div class="ns-text">Approve Proposal</div>
+                        <p class="sm-text">Read through this document and approve the plan.</p>
+                    </div>
+                </div>
+                <div class="ns-step glass-panel shadow-box">
+                    <div class="ns-number">2</div>
+                    <div class="ns-content">
+                        <div class="ns-text">Send Photos & Details</div>
+                        <p class="sm-text">Provide the images and text content you'd like to use on the site.
+                        </p>
+                    </div>
+                </div>
+                <div class="ns-step glass-panel shadow-box">
+                    <div class="ns-number">3</div>
+                    <div class="ns-content">
+                        <div class="ns-text">Send Initial Deposit</div>
+                        <p class="sm-text">Sign off on the final details and process the 50% starting deposit.
+                        </p>
+                    </div>
+                </div>
+                <div class="ns-step highlight shadow-box">
+                    <div class="ns-number">4</div>
+                    <div class="ns-content">
+                        <div class="ns-text text-white">We Start Building</div>
+                        <p class="sm-text text-white opacity-80">OrvynLabs starts the design and development work right
+                            away!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Page 15: Terms of Agreement & Signatures -->
+    <section class="slide-page">
+        <div class="slide-header">
+            <h2 class="slide-title">TERMS & SIGNATURES</h2>
+            <div class="slide-divider"></div>
+        </div>
+        <div class="slide-content terms-layout-v">
+            <div class="terms-text">
+                <h4 class="sub-header-style mb-4">Client Requirements & Legal Framework</h4>
+                <ul class="legal-list">
+                    <li><strong>Client Responsibilities:</strong> The client must provide all necessary materials
+                        (photos, logos, and text) before the project building begins. Delays in providing materials or
+                        feedback will delay the project timeline.</li>
+                    <li><strong>Scope of Work:</strong> This proposal covers only the features listed above. If the
+                        client requests additional features or major design changes after the initial plans are
+                        approved, OrvynLabs will provide a separate quote and add extra development time.</li>
+                    <li><strong>Payments & Cancellation:</strong> The initial 50% deposit is non-refundable once work
+                        begins. If the project is canceled by the client midway, OrvynLabs will bill for the hours
+                        completed up to that point. Work will be paused if payments are delayed.</li>
+                    <li><strong>Ownership & Copyright:</strong> Breeze Garden Resort will fully own the final website
+                        design, content, and source code <strong>only after</strong> the final payment has been made in
+                        full. Until then, all materials remain the total property of OrvynLabs.</li>
+                    <li><strong>Agency Portfolio:</strong> OrvynLabs reserves the right to capture screenshots of the
+                        website and use them in our own agency portfolio and social media for marketing purposes.</li>
+                    <li><strong>Maintenance & Warranty:</strong> After the site goes live, OrvynLabs provides an 8-month
+                        warranty strictly for fixing bugs, errors, and implementing security patches. This free warranty
+                        <strong>does not</strong> include adding any new features, layout changes, or extra pages; those
+                        will require an additional payment. If the client breaks the website by altering the code
+                        directly, this warranty is voided.
+                    </li>
+                    <li><strong>Third-Party Services & Free Tiers:</strong> OrvynLabs utilizes free-tier hosting (Vercel)
+                        and database solutions (MongoDB Atlas) to keep initial costs low. If these third-party companies
+                        expire their free trials, remove their free plans, or if project usage exceeds the free limits
+                        in the future, the client (Breeze Garden Resort) will be responsible for all associated costs of
+                        upgrading to paid hosting or database plans.</li>
+                    <li><strong>Confidentiality:</strong> Both parties agree to keep all business information, pricing,
+                        and server passwords strictly private.</li>
+                </ul>
+            </div>
+
+            <div class="signature-area mt-auto">
+                <h3 class="box-title mb-4">Formal Acceptance</h3>
+                <div class="sig-grid">
+                    <div class="sig-block">
+                        <div class="sig-line"></div>
+                        <p class="sig-label">Authorized Client Signature</p>
+                        <p class="sig-company">Breeze Garden Resort</p>
+                        <p class="sig-date">Date: ________________</p>
+                    </div>
+                    <div class="sig-block">
+                        <div class="sig-line"></div>
+                        <p class="sig-label">Authorized Agency Signature</p>
+                        <p class="sig-company">OrvynLabs</p>
+                        <p class="sig-date">Date: ________________</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Initialize Lucide Icons -->
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
